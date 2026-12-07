@@ -1,3 +1,4 @@
+![CI](https://github.com/ELiSiSi/enterprise-tour-booking-api/actions/workflows/ci.yml/badge.svg)
 # Enterprise Tour Booking API
 
 ![Node.js](https://img.shields.io/badge/Node.js-22%2B-green)
